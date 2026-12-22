@@ -1920,6 +1920,36 @@ main:has(> .page-skeleton) {
   color: var(--muted); font-size: 16px;
 }
 
+/* Side project under the case studies on /work */
+.side-project {
+  margin-top: 96px;
+}
+
+.side-project .section-head {
+  margin-bottom: 32px;
+}
+
+.side-project h3 {
+  font-size: 23px;
+}
+
+.side-project p {
+  font-size: 17px; max-width: 68ch;
+}
+
+.side-project p + p {
+  margin-top: 12px;
+}
+
+.side-project p a {
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
+.side-project-links {
+  display: flex; flex-wrap: wrap;
+  gap: 12px; margin-top: 24px;
+}
+
 .tool-list {
   list-style: none; margin: 0;
   padding: 0; display: flex;
