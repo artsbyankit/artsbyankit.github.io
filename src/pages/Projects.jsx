@@ -32,9 +32,10 @@ export default function Projects() {
           <div className="skill-box reveal">
             <div className="card-tags">
               <span className="tag">Desktop app</span>
-              <span className="tag">First version</span>
+              <span className="tag">Version 2.0</span>
             </div>
-            <h3>BandwidthGoblin Rust</h3>
+            <img src="/images/bandwidthgoblin.png" alt="" width="56" height="56" loading="lazy" />
+            <h3>BandwidthGoblin</h3>
             <p>
               A free download manager that uses every internet connection you have at once:
               Wi-Fi, an Ethernet cable and your phone’s hotspot, all on the same file. It
@@ -43,13 +44,13 @@ export default function Projects() {
             </p>
             <p>
               Based on <a href="https://github.com/anmolkapil/plexo" target="_blank" rel="noreferrer">Plexo</a> by
-              Anmol Kapil. This edition is written in Rust, with AI doing the coding.
+              Anmol Kapil. Written in Rust, with AI doing the coding.
             </p>
             <div className="side-project-links">
-              <a className="btn btn-primary" href="https://github.com/artsbyankit/BandwidthGoblin-RS/releases" target="_blank" rel="noreferrer">
+              <a className="btn btn-primary" href="https://github.com/artsbyankit/BandwidthGoblin/releases/latest" target="_blank" rel="noreferrer">
                 Download it
               </a>
-              <a className="btn" href="https://github.com/artsbyankit/BandwidthGoblin-RS" target="_blank" rel="noreferrer">
+              <a className="btn" href="https://github.com/artsbyankit/BandwidthGoblin" target="_blank" rel="noreferrer">
                 See the code
               </a>
             </div>

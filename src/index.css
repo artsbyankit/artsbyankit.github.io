@@ -1945,6 +1945,7 @@ main:has(> .page-skeleton) {
   text-decoration: underline; text-underline-offset: 3px;
 }
 
+.side-project img { display: block; margin-block: 4px 14px; }
 .side-project-links {
   display: flex; flex-wrap: wrap;
   gap: 12px; margin-top: 24px;
