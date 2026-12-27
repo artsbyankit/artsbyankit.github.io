@@ -32,7 +32,7 @@ export default function Projects() {
           <div className="skill-box reveal">
             <div className="card-tags">
               <span className="tag">Desktop app</span>
-              <span className="tag">Version 2.0</span>
+              <span className="tag">Version 2.0.1</span>
             </div>
             <img src="/images/bandwidthgoblin.png" alt="" width="56" height="56" loading="lazy" />
             <h3>BandwidthGoblin</h3>
