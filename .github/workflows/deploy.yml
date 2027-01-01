@@ -35,7 +35,7 @@ jobs:
       # practices against the budgets in lighthouserc.json. Reports are kept as
       # a workflow artifact; nothing is uploaded anywhere public.
       - run: npx --yes @lhci/cli@0.15.1 autorun
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: lighthouse
